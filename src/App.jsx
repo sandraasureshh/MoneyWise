@@ -130,7 +130,7 @@ const [activePage, setActivePage] = useState('Dashboard');
         {activePage === 'Dashboard' && (
   <>
 
-        <h1>Welcome back, Sann!</h1>
+        <h1>Welcome back!</h1>
         <p className="subtitle">
           Here's an overview of your finances.
         </p>
