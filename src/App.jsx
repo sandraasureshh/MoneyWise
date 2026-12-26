@@ -1,9 +1,9 @@
 
 import { useState, useEffect } from 'react';
 import './App.css';
-import Transactions from './pages/Transactions';
-import Analytics from './pages/Analytics';
-import Lending from './pages/Lending';
+import Transactions from './pages/transactions';
+import Analytics from './pages/analytics';
+import Lending from './pages/lending';
 
 function App() {
 
